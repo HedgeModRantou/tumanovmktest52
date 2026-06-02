@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_characters"
+        android:icon="@drawable/ic_characters"
+        android:title="Персонажи" />
+    <item
+        android:id="@+id/nav_relics"
+        android:icon="@drawable/ic_relics"
+        android:title="Реликвии" />
+    <item
+        android:id="@+id/nav_paths"
+        android:icon="@drawable/ic_paths"
+        android:title="Пути" />
+    <item
+        android:id="@+id/nav_second"
+        android:icon="@drawable/ic_next"
+        android:title="Следующая Activity" />
+    <item
+        android:id="@+id/nav_database"
+        android:icon="@drawable/ic_database"
+        android:title="База данных" />
+</menu>
